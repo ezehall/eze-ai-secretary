@@ -14098,5 +14098,99 @@
         "today_change_percent": -5.31
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "total_market_value_yen": 2737084,
+    "total_cost_yen": 4229499,
+    "total_unrealized_yen": -1492415,
+    "total_unrealized_percent": -35.29,
+    "holdings": [
+      {
+        "ticker": "IONL",
+        "market_value_yen": 276956,
+        "today_change_percent": 12.66
+      },
+      {
+        "ticker": "IONQ",
+        "market_value_yen": 332409,
+        "today_change_percent": 6.32
+      },
+      {
+        "ticker": "ARQQ",
+        "market_value_yen": 352152,
+        "today_change_percent": 5.26
+      },
+      {
+        "ticker": "RGTI",
+        "market_value_yen": 379621,
+        "today_change_percent": 4.38
+      },
+      {
+        "ticker": "ARM",
+        "market_value_yen": 130605,
+        "today_change_percent": 6.2
+      },
+      {
+        "ticker": "MU",
+        "market_value_yen": 124806,
+        "today_change_percent": 4.21
+      },
+      {
+        "ticker": "AVGO",
+        "market_value_yen": 114937,
+        "today_change_percent": 1.95
+      },
+      {
+        "ticker": "PLTR",
+        "market_value_yen": 87485,
+        "today_change_percent": 2.4
+      },
+      {
+        "ticker": "QUBT",
+        "market_value_yen": 125844,
+        "today_change_percent": 1.52
+      },
+      {
+        "ticker": "7272",
+        "market_value_yen": 173900,
+        "today_change_percent": 0.93
+      },
+      {
+        "ticker": "SPCX",
+        "market_value_yen": 72028,
+        "today_change_percent": 0.91
+      },
+      {
+        "ticker": "QMCO",
+        "market_value_yen": 37404,
+        "today_change_percent": 0.79
+      },
+      {
+        "ticker": "GOOG",
+        "market_value_yen": 42449,
+        "today_change_percent": -0.33
+      },
+      {
+        "ticker": "GOOGL",
+        "market_value_yen": 43025,
+        "today_change_percent": -0.33
+      },
+      {
+        "ticker": "OKLO",
+        "market_value_yen": 71193,
+        "today_change_percent": -0.49
+      },
+      {
+        "ticker": "TSM",
+        "market_value_yen": 155934,
+        "today_change_percent": -0.68
+      },
+      {
+        "ticker": "NVDA",
+        "market_value_yen": 216335,
+        "today_change_percent": -1.75
+      }
+    ]
   }
 ]
